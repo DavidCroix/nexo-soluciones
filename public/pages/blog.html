@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blog y Recursos - Nexo Soluciones</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee4b2b", // Rojo Coral
+                        "deep-blue": "#1a2a44", // Azul Profundo
+                        "cyan-accent": "#00bcd4", // Cian
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221310",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Navigation Bar -->
+<header class="flex items-center justify-between border-b border-solid border-[#e6dddb] bg-white dark:bg-background-dark px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-4 text-deep-blue dark:text-white">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold leading-tight tracking-[-0.015em]">Nexo Soluciones</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-deep-blue dark:text-gray-200 text-sm font-medium hover:text-cyan-accent" href="#">Inicio</a>
+<a class="text-deep-blue dark:text-gray-200 text-sm font-medium hover:text-cyan-accent" href="#">Servicios</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary" href="#">Blog</a>
+<a class="text-deep-blue dark:text-gray-200 text-sm font-medium hover:text-cyan-accent" href="#">Recursos</a>
+<a class="text-deep-blue dark:text-gray-200 text-sm font-medium hover:text-cyan-accent" href="#">Contacto</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-gray-100 dark:bg-gray-800 rounded-lg px-3 py-1.5">
+<span class="material-symbols-outlined text-gray-500 text-xl">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm w-40" placeholder="Buscar recursos..." type="text"/>
+</div>
+<button class="bg-primary hover:bg-red-600 text-white px-5 py-2 rounded-lg text-sm font-bold transition-colors">
+                    Solicitar Demo
+                </button>
+</div>
+</header>
+<main class="flex-1 flex flex-col items-center">
+<div class="layout-content-container flex flex-col max-w-[1200px] w-full px-4 md:px-10 py-8">
+<!-- Hero Section: Featured Article -->
+<section class="mb-12">
+<div class="@[480px]:gap-8 flex flex-col gap-6 lg:flex-row bg-white dark:bg-gray-900 rounded-xl overflow-hidden shadow-sm border border-gray-100 dark:border-gray-800">
+<div class="w-full lg:w-3/5 bg-center bg-no-repeat aspect-video bg-cover" data-alt="Modern business office with team working on CRM software" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBg20lektczszvfGR9NadJRUfSDzXQSslbMOnJCIRXkXkSN2mlansrPYqbjAvYOqpU-P29KlFtpLh_7-qI0sSNPXrdcz7k4UQAOYSJZKMfnYMY_B4jI-6TUq-wIhZVRrnlxOyRUcQdDtUH_SBenn0CZQbh8caoX6x1dkPN96yVfr46MxbP860qJwnQNa1EuO8wUiTeRpGucVP_OZxgkMoBHJrQeyOs2INJ_KL8H0KDJuB4kwj2xLbRSfIlU_k76rwrHJMsTI4flGGk");'>
+</div>
+<div class="flex flex-col gap-6 p-8 lg:w-2/5 justify-center">
+<div class="flex flex-col gap-3">
+<span class="text-cyan-accent font-bold text-xs uppercase tracking-wider">Artículo Destacado</span>
+<h1 class="text-deep-blue dark:text-white text-3xl font-black leading-tight tracking-tight lg:text-4xl">
+                                    5 señales de que necesitas un CRM a la medida
+                                </h1>
+<p class="text-gray-600 dark:text-gray-400 text-base leading-relaxed">
+                                    Descubre cómo un sistema personalizado puede transformar la eficiencia de tu equipo y potenciar tus ventas mediante la automatización inteligente.
+                                </p>
+</div>
+<button class="flex items-center justify-center gap-2 bg-primary hover:bg-red-600 text-white rounded-lg h-12 px-6 font-bold transition-all w-fit">
+                                Leer artículo completo
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Section Header and Filters -->
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+<h2 class="text-deep-blue dark:text-white text-2xl font-bold">Últimos Artículos y Recursos</h2>
+<div class="flex border-b border-gray-200 dark:border-gray-800 gap-6">
+<a class="border-b-2 border-primary text-deep-blue dark:text-white pb-2 text-sm font-bold" href="#">Todos</a>
+<a class="border-b-2 border-transparent text-gray-500 hover:text-cyan-accent pb-2 text-sm font-bold transition-colors" href="#">Tecnología</a>
+<a class="border-b-2 border-transparent text-gray-500 hover:text-cyan-accent pb-2 text-sm font-bold transition-colors" href="#">Software</a>
+<a class="border-b-2 border-transparent text-gray-500 hover:text-cyan-accent pb-2 text-sm font-bold transition-colors" href="#">Estrategia</a>
+</div>
+</div>
+<div class="flex flex-col lg:flex-row gap-10">
+<!-- Main Content: Articles Grid -->
+<div class="flex-1">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Article Card 1 -->
+<div class="flex flex-col gap-4 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-sm overflow-hidden" data-alt="Cloud data security concepts with abstract digital icons" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCMXAFQLRxEjklrhSQPbVP3XNeeS1PI2XMTPDm92VKzQE6PhTolLpgYMdKZSfo5mopXadShmCU7H9rJiVMRf7aGO0cVFHFrbjgppJn54GqWxlFoMQ5pOdrQjq5VcwqbTPTa2S1_q_gfXiyaG5-RsvY_57YwYF1GSIvhBF147ICawJzS2rbhAQLy6fxNG1xH_OqOlb-R0wU3Gw0L_bRmjD6RgzlFYkbyT7qmxsLjofIr6dXmXBXxZjB9fBRDJDTa1iF4xl7AppCcZyQ");'>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-cyan-accent text-xs font-bold uppercase">Seguridad</span>
+<h3 class="text-deep-blue dark:text-white text-xl font-bold group-hover:text-primary transition-colors">Seguridad en la nube para PyMEs</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm line-clamp-2">Protege los activos más valiosos de tu empresa con protocolos de seguridad de última generación.</p>
+<a class="text-primary text-sm font-bold flex items-center gap-1 mt-2 hover:underline" href="#">
+                                        Leer más <span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Article Card 2 -->
+<div class="flex flex-col gap-4 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-sm overflow-hidden" data-alt="Artificial intelligence brain and futuristic circuit patterns" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAF_-UA5RHjW4hJhyBJPxjqESFMdLPOsRPww_486gJaMuaUJSq_lHSIBCHnE7y56_qMmZfA4leMD_MT8st073NRhX23R3-CBXMVQyPSDFjcWAq662taFJEf3IjnAR0GT_C42cYusVX-2lI9UZQg5OEMKo6hnWWFQaNp9An0WSKI8vWiqUoWwxtRNeQUgoAA-w5aa1zVoLPy467DwSnqpJNM01EoO9MWZ8eadZsqWLOni8bMOuAA_vtX4Z7agcrmZs6pjKbegrv8AMo");'>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-cyan-accent text-xs font-bold uppercase">Software</span>
+<h3 class="text-deep-blue dark:text-white text-xl font-bold group-hover:text-primary transition-colors">IA: El futuro del desarrollo</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm line-clamp-2">Cómo la inteligencia artificial está redefiniendo los ciclos de vida del desarrollo de software corporativo.</p>
+<a class="text-primary text-sm font-bold flex items-center gap-1 mt-2 hover:underline" href="#">
+                                        Leer más <span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Article Card 3 -->
+<div class="flex flex-col gap-4 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-sm overflow-hidden" data-alt="Dashboard showing data visualization and workflow optimization" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDyrm4Q_-UD5E96T4chLkSOYdt8VG_j_R3PVDbqM9haqKbWIsMFbYfBrSI8SEZenchIkXOX7YFtIjHDEWW7gk_eZJzKN4X1bYhUC59klfPF2trKOSDrKzC8gmzmMykTa7QPaby2C8cGTjCx64CaoDhPhZTZJzIvYDC2UGglrw8RC3r6i338SVjxVMtY7ypqZzxAk3ntT0xO_jt32Tiuz6yXFfB_F9Us55vI5BHDYVh5n-UINCExakMDNLwmlsOzZ9jRnrm3CACjlUo");'>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-cyan-accent text-xs font-bold uppercase">Productividad</span>
+<h3 class="text-deep-blue dark:text-white text-xl font-bold group-hover:text-primary transition-colors">Optimización de flujos de trabajo</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm line-clamp-2">Metodologías ágiles y herramientas digitales para maximizar el rendimiento operativo.</p>
+<a class="text-primary text-sm font-bold flex items-center gap-1 mt-2 hover:underline" href="#">
+                                        Leer más <span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+<!-- Article Card 4 -->
+<div class="flex flex-col gap-4 group">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-sm overflow-hidden" data-alt="Data migration process illustrated with digital storage icons" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSQETOL-BS_A6bFKDkncUO__BT09yYRxc3zF-MyuZXVIDnLC0hUEjQWal-59Mm8KScCwQEK0JWFCrpFR_MitFY9G5CYXpPLZ6yiwPxR5Mp-Nu8c9LxfwUOmr71yFfOQ0SfywPBJ-VCh8W6ea2wP03wwDAk1Ui3RH7jcBC2ytSI_ec6qcsyQ0QXMWih2tmkQrq1hSJMUTpgHi9Z-LFPkNYZVZS3vz96R5Sy_Z-_zXd1Qa10k9wSxm186P68TWfjw6FrOA_GNQjVHb8");'>
+</div>
+<div class="flex flex-col gap-2">
+<span class="text-cyan-accent text-xs font-bold uppercase">Tecnología</span>
+<h3 class="text-deep-blue dark:text-white text-xl font-bold group-hover:text-primary transition-colors">Migración de datos sin riesgos</h3>
+<p class="text-gray-600 dark:text-gray-400 text-sm line-clamp-2">Guía paso a paso para mover la infraestructura de tu empresa hacia entornos híbridos.</p>
+<a class="text-primary text-sm font-bold flex items-center gap-1 mt-2 hover:underline" href="#">
+                                        Leer más <span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center mt-12 gap-2">
+<button class="size-10 flex items-center justify-center border border-gray-200 dark:border-gray-700 rounded text-deep-blue dark:text-white font-bold bg-white dark:bg-gray-800">1</button>
+<button class="size-10 flex items-center justify-center border border-gray-200 dark:border-gray-700 rounded text-gray-500 hover:bg-gray-50 transition-colors">2</button>
+<button class="size-10 flex items-center justify-center border border-gray-200 dark:border-gray-700 rounded text-gray-500 hover:bg-gray-50 transition-colors">3</button>
+<button class="size-10 flex items-center justify-center border border-gray-200 dark:border-gray-700 rounded text-gray-500 hover:bg-gray-50 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Sidebar: Newsletter Subscription -->
+<aside class="w-full lg:w-80 flex flex-col gap-8">
+<div class="bg-deep-blue p-8 rounded-xl text-white">
+<h3 class="text-xl font-bold mb-4">Suscríbete al Newsletter</h3>
+<p class="text-gray-300 text-sm mb-6 leading-relaxed">
+                                Recibe las últimas tendencias en tecnología y software directamente en tu bandeja de entrada cada semana.
+                            </p>
+<form class="flex flex-col gap-4">
+<input class="w-full rounded-lg bg-white/10 border-white/20 text-white placeholder:text-gray-400 focus:border-cyan-accent focus:ring-cyan-accent" placeholder="Tu correo electrónico" type="email"/>
+<button class="bg-primary hover:bg-red-600 text-white font-bold py-3 rounded-lg transition-colors" type="submit">
+                                    Suscribirme ahora
+                                </button>
+</form>
+<p class="text-[10px] text-gray-400 mt-4 text-center">
+                                No compartimos tus datos. Puedes darte de baja en cualquier momento.
+                            </p>
+</div>
+<!-- Popular Categories -->
+<div class="bg-white dark:bg-gray-900 border border-gray-100 dark:border-gray-800 p-6 rounded-xl">
+<h3 class="text-deep-blue dark:text-white font-bold mb-4">Temas Populares</h3>
+<div class="flex flex-wrap gap-2">
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#CRM</span>
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#SaaS</span>
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#DataAnalytics</span>
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#UIUX</span>
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#CyberSecurity</span>
+<span class="bg-gray-100 dark:bg-gray-800 px-3 py-1 rounded-full text-xs text-gray-600 dark:text-gray-300 font-medium hover:bg-cyan-accent/20 cursor-pointer transition-colors">#Agile</span>
+</div>
+</div>
+<!-- Featured Resource -->
+<div class="bg-cyan-accent/10 border border-cyan-accent/20 p-6 rounded-xl relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-deep-blue font-bold mb-2">Ebook Gratuito</h3>
+<p class="text-deep-blue/70 text-sm mb-4">Guía completa de Transformación Digital 2024.</p>
+<a class="text-deep-blue font-bold text-sm underline" href="#">Descargar PDF</a>
+</div>
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-8xl text-cyan-accent/20 -rotate-12">menu_book</span>
+</div>
+</aside>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-deep-blue dark:bg-black text-white py-12 px-10">
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-4">
+<div class="flex items-center gap-3 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M4 42.4379C4 42.4379 14.0962 36.0744 24 41.1692C35.0664 46.8624 44 42.2078 44 42.2078L44 7.01134C44 7.01134 35.068 11.6577 24.0031 5.96913C14.0971 0.876274 4 7.27094 4 7.27094L4 42.4379Z" fill="currentColor"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold">Nexo Soluciones</h2>
+</div>
+<p class="text-gray-400 text-sm">Impulsando el crecimiento empresarial a través de tecnología personalizada y soluciones de software innovadoras.</p>
+</div>
+<div>
+<h4 class="font-bold mb-4">Compañía</h4>
+<ul class="text-gray-400 text-sm space-y-2">
+<li><a class="hover:text-primary transition-colors" href="#">Sobre nosotros</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Carreras</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Partners</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Soporte</h4>
+<ul class="text-gray-400 text-sm space-y-2">
+<li><a class="hover:text-primary transition-colors" href="#">Centro de ayuda</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Documentación API</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Estado del sistema</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4">Legal</h4>
+<ul class="text-gray-400 text-sm space-y-2">
+<li><a class="hover:text-primary transition-colors" href="#">Privacidad</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Términos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-[1200px] mx-auto mt-12 pt-8 border-t border-gray-800 text-center text-gray-500 text-xs">
+                © 2024 Nexo Soluciones S.A. Todos los derechos reservados.
+            </div>
+</footer>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Nuestros Servicios - Nexo Soluciones</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-cyan": "#17a2b8",
+              "deep-blue": "#1a3a5f",
+              "coral-red": "#e65555",
+              "background-light": "#f8fafc",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              "display": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --primary-cyan: #17a2b8;
+            --deep-blue: #1a3a5f;
+            --coral-red: #e65555;
+        }
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .service-card-gradient {
+            background: linear-gradient(135deg, var(--primary-cyan) 0%, var(--deep-blue) 100%);
+        }
+        .service-card-highlight {
+            background: linear-gradient(135deg, #1fa2ff 0%, #12d8fa 50%, #1a3a5f 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-10 py-3 sticky top-0 z-50">
+<div class="flex items-center gap-3">
+<div class="flex items-center justify-center">
+<img alt="Logo Icon" class="w-8 h-8 rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlHtIhb9EF5Ou_9OaiQNw8OnZ8GGOwqHKh6yzsdTayk4bHKSJ917QRaoUrfLWXlsqMyfkMkwihR5kxf53qHT-SZlMn4_oA3sTU4zTCrRaIMIOFY7MBQjCbalRGdruRhIYtqB9KAmU_rdidV4_j61RX3mA-V63tdxAk30CehyEldWhXCjAFuLxh7jqiK55UFIRXWWtHJpTk9eOW--25JNCcZi6ZBDsjL8VaZnLF1BB61XWLCt0XI7_NSjGVq4smlvn3wmxOrGUKnA8"/>
+</div>
+<h2 class="text-deep-blue dark:text-white text-xl font-extrabold leading-tight tracking-tight font-display">Nexo <span class="text-primary-cyan">Soluciones</span></h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Inicio</a>
+<a class="text-primary-cyan text-sm font-extrabold" href="#">Servicios</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Casos de Éxito</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Sobre Nosotros</a>
+<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Contacto</a>
+</nav>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-coral-red text-white text-sm font-bold shadow-lg hover:brightness-110 transition-all">
+<span>Solicitar Cotización</span>
+</button>
+</div>
+</header>
+<main class="flex flex-1 flex-col items-center">
+<div class="w-full max-w-[1100px] px-6 py-16 flex flex-col gap-14">
+<div class="flex flex-col gap-4 border-l-4 border-primary-cyan pl-6">
+<h1 class="text-deep-blue dark:text-white text-5xl font-extrabold leading-tight tracking-tighter font-display">Nuestros Servicios</h1>
+<p class="text-slate-500 dark:text-slate-400 text-lg font-medium max-w-2xl">
+                    Soluciones tecnológicas de alto impacto para PYMEs en Latinoamérica. Impulsamos su transformación digital con precisión y eficiencia corporativa.
+                </p>
+</div>
+<div class="flex flex-col gap-10">
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-2xl bg-white dark:bg-slate-800/50 p-8 shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex flex-[3_3_0px] flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary-cyan">
+<span class="material-symbols-outlined font-bold">group</span>
+<span class="text-xs font-extrabold uppercase tracking-[0.2em]">Gestión Comercial</span>
+</div>
+<h3 class="text-deep-blue dark:text-white text-2xl font-extrabold font-display">CRM Personalizado</h3>
+<p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                                Gestione la relación con sus clientes de manera eficiente. Centralice datos, automatice seguimientos de leads y mejore su tasa de conversión con herramientas adaptadas 100% a su flujo de trabajo específico. Incluye tableros de control en tiempo real.
+                            </p>
+</div>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-coral-red text-white text-sm font-black uppercase tracking-wider w-fit hover:scale-105 transition-all shadow-md active:scale-95">
+<span>Solicitar información</span>
+</button>
+</div>
+<div class="w-full md:w-2/5 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-inner border-4 border-slate-50 dark:border-slate-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAUBWhJFZATEM2sKNp-MP9CeYr-OiFB-3-RQphyFAq2oxPtT8SCQeDfdHe6KNkXhTbreu9F9pcxK7am3JOBnbp0QEYqURXD5HFN4j5UeYMorvpMFyBAHv9gwJ4w3Kh49ONhSIA_dm7380AAk-2AGoaNGH99t9w1V8lc_VdD3XMdbcPHoAgWmCPxsIHhZah30m5f0eq2J3XIO8s4dKLcNryfuBIsUz6hftxXMNHOPxauqrEcNaB0JUjzI0EkPS5Ov_RxNqiogrLqdi0");'>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-2xl bg-white dark:bg-slate-800/50 p-8 shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex flex-[3_3_0px] flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary-cyan">
+<span class="material-symbols-outlined font-bold">account_balance</span>
+<span class="text-xs font-extrabold uppercase tracking-[0.2em]">Recursos Empresariales</span>
+</div>
+<h3 class="text-deep-blue dark:text-white text-2xl font-extrabold font-display">Sistemas ERP</h3>
+<p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                                Optimice sus recursos empresariales con una plataforma unificada. Control de inventarios multisede, gestión financiera, cuentas por cobrar y pagar. Una solución robusta que crece junto a su empresa.
+                            </p>
+</div>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-coral-red text-white text-sm font-black uppercase tracking-wider w-fit hover:scale-105 transition-all shadow-md active:scale-95">
+<span>Solicitar información</span>
+</button>
+</div>
+<div class="w-full md:w-2/5 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-inner border-4 border-slate-50 dark:border-slate-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCvZ0dGkBGTLLy37jJTkFDPQqb93DAHGU9TybrcU1SeqYSHTLgDhsXCtAG17buh13za4t1G56kdaqc69SxGrT0w3TUfuVs0GHGw-HGGDKFqHGtdikHdx30z0QRYr1R7VXKfDSOyTbYrD21rJuSuZHOtt4bbECX7hlnT7MGk-Q499jl4HnCXIrwhyBP03LHOtQ9WsOjqYo50iYLytDD9Q3u4SIJGqeKlooRtviF2fnP2U4XOzKdlujkeYku05iP6dL_8xXMciphHCmU");'>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-2xl service-card-gradient p-10 shadow-2xl shadow-deep-blue/20 text-white relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+<div class="flex flex-[3_3_0px] flex-col justify-between gap-8 relative z-10">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-white/90">
+<span class="material-symbols-outlined font-bold">cloud_sync</span>
+<span class="text-xs font-extrabold uppercase tracking-[0.3em]">SERVICIO DESTACADO</span>
+</div>
+<h3 class="text-3xl font-black leading-tight font-display tracking-tight">Integración Oracle NetSuite</h3>
+<p class="text-white/80 text-lg font-medium leading-relaxed max-w-xl">
+                                Sincronización experta con la nube líder. Conectamos sus sistemas actuales y plataformas de e-commerce con Oracle NetSuite para una visibilidad total y automática en tiempo real.
+                            </p>
+</div>
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-lg h-14 px-8 bg-coral-red text-white text-sm font-black uppercase tracking-widest w-fit hover:brightness-110 hover:scale-105 transition-all shadow-[0_10px_20px_-5px_rgba(230,85,85,0.4)]">
+<span>Consultar con un Experto</span>
+</button>
+</div>
+<div class="w-full md:w-2/5 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-2xl border-4 border-white/10 group-hover:scale-[1.02] transition-transform duration-500 relative z-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7xwaaHHz2v12ICf3t33HHSu-NzJ4hfrhUZfNxmWp1CHiH-4_ex93eQeRs3zsv2NwuyoRmmzQ4RjYmH-rzR7uL62i_t7uBfwXAtxEgIO5ynBUwNTT9d4rWHxL4qhF9wZhBJljHuuuIc5jBmDVHkYbtlJam6arkFqKKsaaVx2G4bq9lZqL-l97L6_OCAl6Nf8NW95Pxc8MMvJQwUGKIYVDzR5LB9P3d4aq6rm1iJRYbA-2d4vq6xygID4MZ-TtYS6SWvtWpq1TjNQs");'>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-2xl bg-white dark:bg-slate-800/50 p-8 shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex flex-[3_3_0px] flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary-cyan">
+<span class="material-symbols-outlined font-bold">point_of_sale</span>
+<span class="text-xs font-extrabold uppercase tracking-[0.2em]">Punto de Venta</span>
+</div>
+<h3 class="text-deep-blue dark:text-white text-2xl font-extrabold font-display">POS &amp; Facturación Electrónica</h3>
+<p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                                Cumpla con todas las normativas legales vigentes. Nuestro punto de venta permite una facturación ágil, gestión de turnos y emisión de facturas electrónicas directas, reduciendo errores.
+                            </p>
+</div>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-coral-red text-white text-sm font-black uppercase tracking-wider w-fit hover:scale-105 transition-all shadow-md active:scale-95">
+<span>Solicitar información</span>
+</button>
+</div>
+<div class="w-full md:w-2/5 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-inner border-4 border-slate-50 dark:border-slate-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDNZu6domF_TBdyAjlItQFSJx0JKObdFVnFaWZ_f88EMWDkGwap9r3jFVbRCZAkTRPvO7I3TAjrDMMIzLE3ZedBFPFEUHxYYr9b7JAbZ4aCHdz_JdLGJDTClo7TMowxJGCmdHNkxc32KgWLwCX-Dlr0Fav9qtn7hNTrTGOzZSm24GLn4ARwcT12ufRcKpyFIOavwd4tpldEvnH1ret6CEaXkChfGqoMsl1zqBMHXufVYJhxkSXPJMHfK9t4BhOj73bS8Z2nIiiFmb0");'>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-stretch justify-between gap-8 rounded-2xl bg-white dark:bg-slate-800/50 p-8 shadow-xl shadow-slate-200/50 dark:shadow-none border border-slate-100 dark:border-slate-800">
+<div class="flex flex-[3_3_0px] flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-2 text-primary-cyan">
+<span class="material-symbols-outlined font-bold">code</span>
+<span class="text-xs font-extrabold uppercase tracking-[0.2em]">Software Engineering</span>
+</div>
+<h3 class="text-deep-blue dark:text-white text-2xl font-extrabold font-display">Desarrollo Web a la Medida</h3>
+<p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                                Cuando las soluciones estándar no son suficientes. Creamos aplicaciones web progresivas (PWA) y plataformas complejas. Enfoque total en UX/UI y rendimiento excepcional.
+                            </p>
+</div>
+<button class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-coral-red text-white text-sm font-black uppercase tracking-wider w-fit hover:scale-105 transition-all shadow-md active:scale-95">
+<span>Solicitar información</span>
+</button>
+</div>
+<div class="w-full md:w-2/5 bg-center bg-no-repeat aspect-video bg-cover rounded-xl shadow-inner border-4 border-slate-50 dark:border-slate-700" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD9IKmuWxU9ut-77Fih_i9Tayyw6ofXFTHh2YJetNWR4t7pLszIbYPxktb2Axgn8Xa4r5K9W467SZE5wwL9ojYGG8CcmTZ3CDyJ9hHzEXs45rg6agor7hyUOINXmV3wq-LWGOm11j60z9p2a3c0rr5mySVsj3d7pm754NKY792M2OgYH71-JKy1jbeq5yH_28SA2I8iP0oMn3LbD5o_Dzb1pY6-nR2w_BVijYqaV3y6x8F4UfS8hR1weOOn-8FPiHrH2eQ7SK18pXg");'>
+</div>
+</div>
+</div>
+<div class="mt-8 flex flex-col items-center gap-8 p-12 rounded-[2rem] bg-deep-blue text-white text-center relative overflow-hidden shadow-2xl">
+<div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')]"></div>
+<h4 class="text-4xl font-extrabold font-display relative z-10">¿Listo para transformar su negocio?</h4>
+<p class="text-slate-300 text-lg max-w-xl relative z-10">Nuestros consultores están listos para analizar sus necesidades y proponer la mejor estrategia tecnológica personalizada.</p>
+<div class="flex gap-4 relative z-10">
+<button class="bg-coral-red hover:bg-coral-red/90 text-white font-black uppercase tracking-widest py-4 px-10 rounded-xl transition-all shadow-lg hover:scale-105">
+                        Agendar Consultoría Gratuita
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<footer class="w-full bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
+<div class="max-w-[1100px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<img alt="Logo Icon" class="w-6 h-6 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBme6sOx7W20RSug5F5Xfi_UpQG8o9TJeJdgSpVaTWlJJUmNx704TxWuqLm6YPJJp6-sQstzA7sAa9PE7BHBsyg99kyMARnmnC2lmk2THNtPwOZKPupc4jOa-_DaHb0Wq16c63xKbEHsI4xESCmTeOs-0maglwCiO-qhqpEjw0ABpnAZQYL7xqZ322vbZ5QPrdoVnX_y5O9LSdNfheAa9yDMJOPS794aUyjMi5zRxCIleIKq5EvjM3_4-vVPyWTApW0ZnU-PZ-H8jQ"/>
+<span class="font-extrabold text-deep-blue dark:text-white">Nexo <span class="text-primary-cyan">Soluciones</span></span>
+</div>
+<p class="text-slate-500 text-sm font-medium">© 2024 Nexo Soluciones Tecnológicas S.A. Todos los derechos reservados.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">language</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">mail</span>
+<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">share</span>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
