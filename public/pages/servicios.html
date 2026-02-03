@@ -2,67 +2,79 @@
 <html class="light" lang="es"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Nuestros Servicios - Nexo Soluciones</title>
+<title>Nexo Soluciones - Inicio</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "primary-cyan": "#17a2b8",
-              "deep-blue": "#1a3a5f",
-              "coral-red": "#e65555",
-              "background-light": "#f8fafc",
-              "background-dark": "#0f172a",
-            },
-            fontFamily: {
-              "display": ["Manrope"]
-            },
-            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
-          },
-        },
-      }
-    </script>
 <style type="text/tailwindcss">
         :root {
-            --primary-cyan: #17a2b8;
-            --deep-blue: #1a3a5f;
-            --coral-red: #e65555;
-        }
-        body {
-            font-family: 'Manrope', sans-serif;
-        }
-        .service-card-gradient {
-            background: linear-gradient(135deg, var(--primary-cyan) 0%, var(--deep-blue) 100%);
-        }
-        .service-card-highlight {
-            background: linear-gradient(135deg, #1fa2ff 0%, #12d8fa 50%, #1a3a5f 100%);
+            --deep-blue: #1b365d;
+            --cyan: #17a2b8;
+            --coral-red: #f05454;
+            --coral-hover: #d94343;
         }
     </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1b365d",
+                        "accent-cyan": "#17a2b8",
+                        "cta-coral": "#f05454",
+                        "background-light": "#f8fafc",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
 </head>
-<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
-<div class="relative flex min-h-screen w-full flex-col">
-<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-10 py-3 sticky top-0 z-50">
-<div class="flex items-center gap-3">
-<div class="flex items-center justify-center">
-<img alt="Logo Icon" class="w-8 h-8 rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlHtIhb9EF5Ou_9OaiQNw8OnZ8GGOwqHKh6yzsdTayk4bHKSJ917QRaoUrfLWXlsqMyfkMkwihR5kxf53qHT-SZlMn4_oA3sTU4zTCrRaIMIOFY7MBQjCbalRGdruRhIYtqB9KAmU_rdidV4_j61RX3mA-V63tdxAk30CehyEldWhXCjAFuLxh7jqiK55UFIRXWWtHJpTk9eOW--25JNCcZi6ZBDsjL8VaZnLF1BB61XWLCt0XI7_NSjGVq4smlvn3wmxOrGUKnA8"/>
-</div>
-<h2 class="text-deep-blue dark:text-white text-xl font-extrabold leading-tight tracking-tight font-display">Nexo <span class="text-primary-cyan">Soluciones</span></h2>
-</div>
-<div class="flex flex-1 justify-end gap-8 items-center">
+<body class="font-display bg-background-light dark:bg-background-dark text-[#1e293b] dark:text-slate-200 transition-colors duration-300">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md">
 <nav class="hidden md:flex items-center gap-8">
-<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Inicio</a>
-<a class="text-primary-cyan text-sm font-extrabold" href="#">Servicios</a>
-<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Casos de Éxito</a>
-<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Sobre Nosotros</a>
-<a class="text-slate-600 dark:text-slate-300 text-sm font-semibold hover:text-primary-cyan transition-colors" href="#">Contacto</a>
+    <!-- Agrega data-link y la ruta correcta a cada enlace -->
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/servicios" data-link>Servicios</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/proceso" data-link>Proceso</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#" data-link>Tecnologías</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/blog" data-link>Blog</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/contacto" data-link>Contacto</a>
+    <!-- El botón puede quedarse como está -->
+    <button class="bg-cta-coral hover:bg-[#d94343] text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-md shadow-cta-coral/20 transition-all">
+        Hablemos de tu proyecto
+    </button>
+</nav>    
+<div class="mx-auto max-w-[1280px] px-6 lg:px-20 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="relative flex items-center justify-center">
+<svg class="size-10" fill="none" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle class="text-accent-cyan/20" cx="50" cy="50" r="45" stroke="currentColor" stroke-width="0.5"></circle>
+<path d="M50 15 L85 50 L50 85 L15 50 Z" stroke="var(--deep-blue)" stroke-linejoin="round" stroke-width="6"></path>
+<rect fill="var(--cta-coral)" height="24" transform="rotate(45 50 50)" width="24" x="38" y="38"></rect>
+<circle cx="50" cy="15" fill="var(--accent-cyan)" r="7"></circle>
+<circle cx="85" cy="50" fill="var(--primary)" r="7"></circle>
+<circle cx="50" cy="85" fill="var(--primary)" r="7"></circle>
+<circle cx="15" cy="50" fill="var(--accent-cyan)" r="7"></circle>
+</svg>
+</div>
+<h2 class="text-xl font-extrabold tracking-tight text-primary dark:text-white">Nexo <span class="text-accent-cyan">Soluciones</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#">Servicios</a>
+<a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#">Soluciones</a>
+<a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#">Tecnologías</a>
+<a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#">Blog</a>
+<a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#">Contacto</a>
+<button class="bg-cta-coral hover:bg-[#d94343] text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-md shadow-cta-coral/20 transition-all">
+                    Hablemos de tu proyecto
+                </button>
 </nav>
-<button class="flex min-w-[84px] cursor-pointer items-center justify-center rounded-lg h-10 px-5 bg-coral-red text-white text-sm font-bold shadow-lg hover:brightness-110 transition-all">
-<span>Solicitar Cotización</span>
-</button>
 </div>
 </header>
 <main class="flex flex-1 flex-col items-center">
@@ -183,20 +195,70 @@
 </div>
 </div>
 </main>
-<footer class="w-full bg-white dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800 py-12">
-<div class="max-w-[1100px] mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
-<div class="flex items-center gap-3">
-<img alt="Logo Icon" class="w-6 h-6 rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBme6sOx7W20RSug5F5Xfi_UpQG8o9TJeJdgSpVaTWlJJUmNx704TxWuqLm6YPJJp6-sQstzA7sAa9PE7BHBsyg99kyMARnmnC2lmk2THNtPwOZKPupc4jOa-_DaHb0Wq16c63xKbEHsI4xESCmTeOs-0maglwCiO-qhqpEjw0ABpnAZQYL7xqZ322vbZ5QPrdoVnX_y5O9LSdNfheAa9yDMJOPS794aUyjMi5zRxCIleIKq5EvjM3_4-vVPyWTApW0ZnU-PZ-H8jQ"/>
-<span class="font-extrabold text-deep-blue dark:text-white">Nexo <span class="text-primary-cyan">Soluciones</span></span>
+<footer class="bg-white dark:bg-slate-950 border-t border-slate-100 dark:border-slate-900 py-20">
+<div class="mx-auto max-w-[1280px] px-6 lg:px-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-8">
+<div class="relative flex items-center justify-center scale-75 origin-left">
+<svg class="size-10" fill="none" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 15 L85 50 L50 85 L15 50 Z" stroke="var(--deep-blue)" stroke-linejoin="round" stroke-width="6"></path>
+<rect fill="var(--cta-coral)" height="24" transform="rotate(45 50 50)" width="24" x="38" y="38"></rect>
+<circle cx="50" cy="15" fill="var(--accent-cyan)" r="7"></circle>
+<circle cx="85" cy="50" fill="var(--primary)" r="7"></circle>
+<circle cx="50" cy="85" fill="var(--primary)" r="7"></circle>
+<circle cx="15" cy="50" fill="var(--accent-cyan)" r="7"></circle>
+</svg>
 </div>
-<p class="text-slate-500 text-sm font-medium">© 2024 Nexo Soluciones Tecnológicas S.A. Todos los derechos reservados.</p>
-<div class="flex gap-6">
-<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">language</span>
-<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">mail</span>
-<span class="material-symbols-outlined text-slate-400 cursor-pointer hover:text-primary-cyan transition-colors">share</span>
+<h2 class="text-xl font-black tracking-tight text-primary dark:text-white">Nexo <span class="text-accent-cyan">Soluciones</span></h2>
+</div>
+<p class="text-slate-500 dark:text-slate-400 leading-relaxed font-medium">Potenciando PYMEs en Latinoamérica con tecnología de clase mundial.</p>
+</div>
+<div>
+<h4 class="font-black mb-8 text-primary dark:text-white uppercase tracking-widest text-xs">Empresa</h4>
+<ul class="space-y-5 text-sm font-semibold text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Nosotros</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Servicios</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Soluciones</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Carreras</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-black mb-8 text-primary dark:text-white uppercase tracking-widest text-xs">Recursos</h4>
+<ul class="space-y-5 text-sm font-semibold text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Casos de Éxito</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Documentación API</a></li>
+<li><a class="hover:text-accent-cyan transition-colors" href="#">Help Center</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-black mb-8 text-primary dark:text-white uppercase tracking-widest text-xs">Contacto</h4>
+<ul class="space-y-5 text-sm font-semibold text-slate-600 dark:text-slate-400">
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-accent-cyan text-lg">mail</span> contacto@nexosoluciones.com</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-accent-cyan text-lg">call</span> +52 (55) 1234-5678</li>
+<li class="flex items-center gap-3"><span class="material-symbols-outlined text-accent-cyan text-lg">location_on</span> Ciudad de México, MX</li>
+</ul>
+</div>
+</div>
+<div class="pt-10 border-t border-slate-100 dark:border-slate-900 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest">© 2024 Nexo Soluciones Tecnológicas S.A. de C.V.</p>
+<div class="flex gap-10 text-xs font-black text-slate-400 uppercase tracking-widest">
+<a class="hover:text-accent-cyan transition-colors" href="#">Privacidad</a>
+<a class="hover:text-accent-cyan transition-colors" href="#">Términos</a>
+<a class="hover:text-accent-cyan transition-colors" href="#">Cookies</a>
+</div>
 </div>
 </div>
 </footer>
 </div>
 
-</body></html>
+</body>
+    <!-- Contenedor donde se cargarán las páginas dinámicamente -->
+    <div id="app"></div>
+    
+    <!-- Enlace a tu router.js -->
+    <script src="./js/router.js"></script>
+</body>
+</html>
+</html>

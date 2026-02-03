@@ -1,6 +1,7 @@
-// Router SPA (Single Page Application) para sitios estáticos
+// Router SPA (Single Page Application) para sitios estáticos - VERSIÓN CORREGIDA
 class Router {
     constructor() {
+        // Mapeo de rutas a archivos HTML
         this.routes = {
             '/': 'home',
             '/servicios': 'servicios',
@@ -9,6 +10,8 @@ class Router {
             '/contacto': 'contacto',
             '/blog': 'blog'
         };
+        
+        this.basePath = ''; // IMPORTANTE: Para Netlify, la base es la raíz del sitio
         
         this.init();
     }
@@ -22,7 +25,7 @@ class Router {
             }
         });
         
-        // Manejar navegación del navegador
+        // Manejar navegación del navegador (botones atrás/adelante)
         window.addEventListener('popstate', () => {
             this.loadContent();
         });
@@ -32,7 +35,7 @@ class Router {
     }
     
     async navigate(url) {
-        const path = new URL(url).pathname;
+        const path = new URL(url, window.location.origin).pathname;
         history.pushState({}, '', path);
         await this.loadContent();
     }
@@ -42,26 +45,51 @@ class Router {
         const page = this.routes[path] || '404';
         
         try {
-            // Cargar el HTML de la página (archivos separados en /pages/)
-            const response = await fetch(`/pages/${page}.html`);
+            // 🔥 CORRECCIÓN CLAVE: Busca archivos en la carpeta 'pages' RELATIVA
+            // Si tus archivos están en /public/pages/, la ruta es './pages/'
+            // Si están directamente en /public/, la ruta sería './'
+            const response = await fetch(`./pages/${page}.html`);
+            
+            if (!response.ok) {
+                throw new Error(`Página no encontrada: ${page}`);
+            }
+            
             const html = await response.text();
             
-            document.getElementById('app').innerHTML = html;
+            // Asegúrate de que tienes un elemento con id="app" en tu index.html
+            const appContainer = document.getElementById('app');
+            if (appContainer) {
+                appContainer.innerHTML = html;
+            } else {
+                console.error('Error: No se encontró el elemento con id="app"');
+                document.body.innerHTML = html; // Fallback
+            }
             
             // Actualizar título
             document.title = this.getPageTitle(path);
             
-            // Disparar evento personalizado para scripts específicos
+            // Disparar evento para scripts específicos de página
             window.dispatchEvent(new CustomEvent('pagechanged', {
                 detail: { page, path }
             }));
             
         } catch (error) {
             console.error('Error cargando página:', error);
-            // Cargar página 404
-            const response = await fetch('/pages/404.html');
-            const html = await response.text();
-            document.getElementById('app').innerHTML = html;
+            // Intentar cargar página 404
+            try {
+                const response = await fetch('./pages/404.html');
+                if (response.ok) {
+                    const html = await response.text();
+                    document.getElementById('app').innerHTML = html;
+                }
+            } catch (e) {
+                // Fallback extremo
+                document.getElementById('app').innerHTML = `
+                    <h1>Error 404</h1>
+                    <p>La página solicitada no existe.</p>
+                    <a href="/" data-link>Volver al inicio</a>
+                `;
+            }
         }
     }
     

@@ -38,6 +38,18 @@
 <body class="font-display bg-background-light dark:bg-background-dark text-[#1e293b] dark:text-slate-200 transition-colors duration-300">
 <div class="relative flex min-h-screen flex-col overflow-x-hidden">
 <header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md">
+<nav class="hidden md:flex items-center gap-8">
+    <!-- Agrega data-link y la ruta correcta a cada enlace -->
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/servicios" data-link>Servicios</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/proceso" data-link>Proceso</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="#" data-link>Tecnologías</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/blog" data-link>Blog</a>
+    <a class="text-sm font-semibold hover:text-accent-cyan transition-colors" href="/contacto" data-link>Contacto</a>
+    <!-- El botón puede quedarse como está -->
+    <button class="bg-cta-coral hover:bg-[#d94343] text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-md shadow-cta-coral/20 transition-all">
+        Hablemos de tu proyecto
+    </button>
+</nav>    
 <div class="mx-auto max-w-[1280px] px-6 lg:px-20 py-4 flex items-center justify-between">
 <div class="flex items-center gap-3">
 <div class="relative flex items-center justify-center">
@@ -266,4 +278,12 @@
 </footer>
 </div>
 
-</body></html>
+</body>
+    <!-- Contenedor donde se cargarán las páginas dinámicamente -->
+    <div id="app"></div>
+    
+    <!-- Enlace a tu router.js -->
+    <script src="./js/router.js"></script>
+</body>
+</html>
+</html>
